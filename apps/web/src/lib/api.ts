@@ -1,3 +1,4 @@
+/// <reference types="vite/client" />
 import { z } from 'zod';
 import {
   authResponseSchema,
