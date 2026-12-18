@@ -108,6 +108,22 @@ export function createApp(
       );
     next();
   });
+  // The hosted frontend is a separate Render origin. Keep CORS narrow: only
+  // the configured frontend may send credentialed browser requests.
+  app.use((req, res, next) => {
+    if (req.get('origin') === config.APP_ORIGIN) {
+      res.setHeader('Access-Control-Allow-Origin', config.APP_ORIGIN);
+      res.setHeader('Access-Control-Allow-Credentials', 'true');
+      res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+      res.setHeader('Access-Control-Allow-Methods', 'GET,HEAD,POST,PATCH,DELETE,OPTIONS');
+      res.setHeader('Vary', 'Origin');
+    }
+    if (req.method === 'OPTIONS') {
+      res.sendStatus(204);
+      return;
+    }
+    next();
+  });
   app.use(express.json({ limit: '32kb' }), cookieParser());
   app.use(
     '/api',
