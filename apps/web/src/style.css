@@ -784,27 +784,57 @@ textarea.select {
   font-weight: 600;
   line-height: 1.25;
 }
-.sound-button {
+.volume-slider {
+  height: 1.35rem;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+/* The slider opens beside the button when pointed at. */
+.sound-control {
   position: absolute;
   top: 0.6rem;
   inset-inline-end: 0.6rem;
   z-index: 1;
+  display: flex;
+  align-items: center;
+  border: 1px solid #ffffff40;
+  border-radius: 2rem;
+  background: #111413b3;
+  color: #f2f3ed;
+}
+.sound-control:hover {
+  background: #111413;
+}
+.sound-control > button {
   display: grid;
   place-items: center;
   width: 2rem;
   height: 2rem;
-  border: 1px solid #ffffff40;
-  border-radius: 50%;
-  background: #111413b3;
-  color: #f2f3ed;
 }
-.sound-button:hover {
-  background: #111413;
+.sound-control > button:hover {
   color: #d0e7a0;
 }
-.hero > .sound-button {
+.sound-control > .volume-slider {
+  width: 0;
+  min-width: 0;
+  opacity: 0;
+  accent-color: #d0e7a0;
+  transition:
+    width 0.2s,
+    margin 0.2s,
+    opacity 0.2s;
+}
+.sound-control:hover > .volume-slider,
+.sound-control > .volume-slider:active {
+  width: 5rem;
+  margin-inline-start: 0.75rem;
+  opacity: 1;
+}
+.hero > .sound-control {
   top: 1.25rem;
   inset-inline-end: 1.25rem;
+}
+.hero > .sound-control > button {
   width: 2.5rem;
   height: 2.5rem;
 }

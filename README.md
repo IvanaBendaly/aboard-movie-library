@@ -160,9 +160,9 @@ Discover opens with a sliding banner, then Suggestions (films an admin features)
 
 Explore holds the full collection. Type a title, a keyword or a sentence in any supported language, and combine it with moods, genre, year and sorting. From the results you can pass the same question to the assistant. News has its own page.
 
-Resting the pointer on a card enlarges it and plays 15 seconds of the trailer, then shows pictures from it. Browsers allow sound only after a first click on the page; the speaker button mutes every preview at once. A film’s page uses a different scene from its card when the trailer provides one.
+Resting the pointer on a card enlarges it and plays 15 seconds of the trailer, then shows pictures from it. Browsers allow sound only after a first click on the page; the speaker button mutes every preview at once, and the slider beside it sets their volume. A film’s page uses a different scene from its card when the trailer provides one.
 
-The language menu and the settings button are at the top right. Settings cover dark, light or automatic theme, text size, high contrast, less motion, trailer previews and their sound; they are kept in the browser.
+The language menu and the settings button are at the top right. Settings cover dark, light or automatic theme, text size, high contrast, less motion, trailer previews, their sound and its volume; they are kept in the browser.
 
 Artwork credits appear on movie details, with the trailer or full film where one is linked: YouTube trailers and video files play on the page, other links open in a new tab. Registration includes DOB; library items can be saved, marked watched, moved back and removed. Admins can create, edit, classify and delete movies. Loading, retry, empty, validation and success states are provided throughout. Routes are lazy-loaded; session changes clear account-scoped caches. Authentication uses HttpOnly cookies, never browser-stored tokens. All role, content and ownership decisions remain enforced by the API.
 

@@ -3,6 +3,7 @@ import { Volume2, VolumeX } from 'lucide-react';
 import type { Movie } from '@frame/contracts';
 import { changeSettings, useSettings, wantsPreviews } from '../lib/settings';
 import { isFile, trailerFrames, youtubeId } from '../lib/video';
+import { VolumeSlider } from './volume-slider';
 // Long enough that passing over a shelf loads nothing.
 const hoverDelay = 130;
 const clipLength = 15_000;
@@ -38,21 +39,23 @@ const clip = (movie: Movie) => ({
 // clicked or typed somewhere on the page, so until then previews are silent.
 const useSound = () =>
   useSettings().sound && !!navigator.userActivation?.hasBeenActive;
-export function SoundButton({ movie }: { movie: Movie }) {
+export function SoundControl({ movie }: { movie: Movie }) {
   const sound = useSound();
   const { youtube, file } = clip(movie);
   if (!youtube && !file) return null;
   return (
-    <button
-      type="button"
-      // Only there while pointing; the settings have the same choice.
-      tabIndex={-1}
-      aria-label={sound ? 'Mute all previews' : 'Turn on preview sound'}
-      onClick={() => changeSettings({ sound: !sound })}
-      className="sound-button"
-    >
-      {sound ? <Volume2 size={16} /> : <VolumeX size={16} />}
-    </button>
+    // Only there while pointing; the settings have the same choices.
+    <div className="sound-control">
+      <VolumeSlider sound={sound} tabIndex={-1} />
+      <button
+        type="button"
+        tabIndex={-1}
+        aria-label={sound ? 'Mute all previews' : 'Turn on preview sound'}
+        onClick={() => changeSettings({ sound: !sound })}
+      >
+        {sound ? <Volume2 size={16} /> : <VolumeX size={16} />}
+      </button>
+    </div>
   );
 }
 // A loading ring, a short part of the trailer with its sound, then moments from
@@ -60,6 +63,7 @@ export function SoundButton({ movie }: { movie: Movie }) {
 export function MoviePreview({ movie }: { movie: Movie }) {
   const frame = useRef<HTMLIFrameElement>(null);
   const sound = useSound();
+  const { volume } = useSettings();
   const [playing, setPlaying] = useState(false);
   const [stage, setStage] = useState<'loading' | 'clip' | 'pictures'>(
     'loading',
@@ -103,9 +107,9 @@ export function MoviePreview({ movie }: { movie: Movie }) {
       );
     // YouTube adds captions to silent videos.
     send('unloadModule', ['captions']);
-    if (sound) send('setVolume', [50]);
+    if (sound) send('setVolume', [volume]);
     send(sound && stage === 'clip' ? 'unMute' : 'mute');
-  }, [playing, sound, stage]);
+  }, [playing, sound, stage, volume]);
   const { youtube, file } = clip(movie);
   if (!youtube && !file) return null;
   return (
@@ -140,7 +144,7 @@ export function MoviePreview({ movie }: { movie: Movie }) {
       ) : (
         <video
           ref={(video) => {
-            if (video) video.volume = 0.5;
+            if (video) video.volume = volume / 100;
           }}
           src={file!}
           autoPlay

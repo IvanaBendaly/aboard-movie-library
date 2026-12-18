@@ -170,6 +170,60 @@ function topicIn(rest: string) {
   while (requestFiller.has(tokens.at(-1)!)) tokens.pop();
   return tokens.join(' ');
 }
+// Short replies that ask for nothing ("ok and thanks"), in every interface
+// language. The first kind found decides the answer.
+export type SmallTalk = 'bye' | 'no' | 'thanks' | 'hello' | 'ok';
+const smallTalkWords: [SmallTalk, string][] = [
+  [
+    'bye',
+    '(?:good ?|bye )?bye|good night|see (?:you|ya)(?: (?:later|soon))?|that s all|au revoir|adios|hasta luego|tschuss|auf wiedersehen|مع السلامة|وداعا',
+  ],
+  [
+    'no',
+    'no(?: (?:thanks|thank you|thx|merci|gracias))?|nope|non(?: merci)?|nein(?: danke)?|لا(?: شكرا)?',
+  ],
+  [
+    'thanks',
+    'thank ?(?:you|u)|(?:many )?thanks|thx|ty|cheers|merci(?: beaucoup)?|(?:muchas )?gracias|(?:vielen )?dank(?:e(?: schon)?)?|شكرا(?: جزيلا)?',
+  ],
+  [
+    'hello',
+    'hi|hello|hey|good (?:morning|afternoon|evening)|how are you|bonjour|bonsoir|salut|hola|buenos dias|hallo|guten (?:morgen|tag|abend)|مرحبا|اهلا',
+  ],
+  [
+    'ok',
+    'ok|okay|okey|k|alright|all right|fine|sure|yes|yeah|yep|good|great|perfect|nice|cool|awesome|amazing|excellent|lovely|got it|i see|sounds good|will do|oui|d accord|parfait|super|si|vale|perfecto|ja|gut|نعم|حسنا|تمام|ممتاز',
+  ],
+];
+const smallTalkFiller =
+  'and|but|so|very|really|much|a lot|again|there|that s|it s|you re|you are|the best|for (?:your|the|all (?:your|the)) (?:help|suggestions?|recommendations?|movies?|films?)|et|y|und|و';
+export function smallTalk(text: string): SmallTalk | undefined {
+  let rest = plain(text);
+  if (!rest.trim())
+    return /\p{Extended_Pictographic}/u.test(text) ? 'ok' : undefined;
+  const remove = (source: string) => {
+    const before = rest;
+    rest = rest.replace(word(source), ' ').replace(/\s+/g, ' ');
+    return rest !== before;
+  };
+  const kinds = smallTalkWords.filter(([, source]) => remove(source));
+  remove(smallTalkFiller);
+  return rest.trim() ? undefined : kinds[0]?.[0];
+}
+// "Ok, thanks! Something scary" asks for "Something scary". A leading "no" stays:
+// it may leave something out.
+export function withoutSmallTalk(text: string) {
+  for (;;) {
+    const opening = /^([^,.!?;\n]+)[,.!?;\n]+\s*(?=\S)/u.exec(text);
+    const kind = opening && smallTalk(opening[1]!);
+    if (!kind || kind === 'no') break;
+    text = text.slice(opening[0].length);
+  }
+  return text.replace(
+    /^\s*(?:(?:ok(?:ay)?|thanks|thx|thank you)(?: (?:so|very) much)? +(?!to |for ))+(?=\S)/iu,
+    '',
+  );
+}
 const anyOf = (words: [string, ...unknown[]][]) =>
   words.map(([source]) => source).join('|');
 // Names a catalog genre in any interface language: "comédie", "رعب".

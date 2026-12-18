@@ -21,7 +21,7 @@ import { ErrorState } from './common';
 import { Backdrop } from './movie-card';
 import { MovieRow } from './movie-row';
 import { MoodPicker } from './moods';
-import { MoviePreview, SoundButton, useHoverPreview } from './movie-preview';
+import { MoviePreview, SoundControl, useHoverPreview } from './movie-preview';
 const shelfSize = 16;
 const featured = 8;
 // Changes the first featured film and the rotating shelf once a day.
@@ -173,7 +173,7 @@ export function FeaturedHero() {
           {movie && preview.active && <MoviePreview movie={movie} />}
         </HeroSlide>
       </div>
-      {movie && preview.active && <SoundButton movie={movie} />}
+      {movie && preview.active && <SoundControl movie={movie} />}
       {count > 1 && (
         <>
           <button

@@ -3,6 +3,7 @@ import { LogOut, Settings2 } from 'lucide-react';
 import { changeSettings, useSettings } from '../lib/settings';
 import { useSession } from '../lib/session';
 import { Button } from './ui/button';
+import { VolumeSlider } from './volume-slider';
 function Choice<T extends string>({
   label,
   value,
@@ -150,6 +151,7 @@ export function ProfileMenu({
             checked={settings.sound}
             onChange={(sound) => changeSettings({ sound })}
           />
+          <VolumeSlider sound={settings.sound} />
           {user && (
             <div className="border-t border-border pt-3">
               <Button

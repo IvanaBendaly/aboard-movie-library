@@ -78,6 +78,7 @@ beforeEach(() => {
     theme: 'dark',
     previews: true,
     sound: true,
+    volume: 50,
   });
   server.use(
     http.get('*/api/auth/me', () =>
@@ -721,6 +722,21 @@ describe('frontend API flows', () => {
     await waitFor(() => expect(video().src).toContain('2.mp4'));
     expect(video().muted).toBe(true);
     expect(localStorage.getItem('frame-settings')).toContain('"sound":false');
+    // Moving the slider turns the sound on at that level; zero mutes.
+    const slide = (value: number) =>
+      fireEvent.change(screen.getByRole('slider', { name: 'Preview volume' }), {
+        target: { value },
+      });
+    slide(20);
+    expect(video().muted).toBe(false);
+    expect(video().volume).toBe(0.2);
+    slide(0);
+    expect(video().muted).toBe(true);
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Turn on preview sound' }),
+    );
+    expect(video().volume).toBe(0.2);
+    expect(localStorage.getItem('frame-settings')).toContain('"volume":20');
     Reflect.deleteProperty(navigator, 'userActivation');
     vi.unstubAllGlobals();
   });

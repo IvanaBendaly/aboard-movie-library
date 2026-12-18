@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Film, ArrowUpRight, Play, Star } from 'lucide-react';
 import type { Movie } from '@frame/contracts';
 import { smallPicture } from '../lib/video';
-import { MoviePreview, SoundButton, useHoverPreview } from './movie-preview';
+import { MoviePreview, SoundControl, useHoverPreview } from './movie-preview';
 // Picks the first picture that works.
 function usePicture(...sources: (string | null | undefined)[]) {
   const [failed, setFailed] = useState<string[]>([]);
@@ -182,7 +182,7 @@ export function MovieCard({
           <ArrowUpRight className="size-4 shrink-0 text-muted-foreground rtl:-scale-x-100" />
         </div>
       </Link>
-      {preview.active && <SoundButton movie={movie} />}
+      {preview.active && <SoundControl movie={movie} />}
       <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
         <span>{movie.year}</span>
         <span aria-hidden="true">·</span>

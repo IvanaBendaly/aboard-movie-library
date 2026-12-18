@@ -204,6 +204,35 @@ describe('free assistant', () => {
     }
     expect((await ask('No romance')).reply).toContain('What would you like');
   });
+  it.each([
+    ['ok and thanks', 'You’re welcome'],
+    ['Thank you so much!', 'You’re welcome'],
+    ['merci beaucoup', 'You’re welcome'],
+    ['شكراً', 'You’re welcome'],
+    ['OK', 'Great!'],
+    ['👍', 'Great!'],
+    ['no thanks', 'No problem'],
+    ['ok bye', 'Goodbye'],
+    ['Hi there', 'Hello!'],
+  ])('answers "%s" politely', async (text, reply) => {
+    const ask = await chatWith(fakeModels());
+    const answer = await ask('Find a comedy', text);
+    expect(answer.reply).toContain(reply);
+    expect(answer.titles).toEqual([]);
+  });
+  it('ignores courtesies around a request', async () => {
+    const ask = await chatWith(fakeModels());
+    for (const text of ['ok something scary', 'Great, thanks! Horror'])
+      expect((await ask(text)).titles).toEqual(['Deep']);
+    expect(
+      (await ask('A comedy', 'ok thanks', 'Under 90 minutes')).titles.sort(),
+    ).toEqual(['Bakery', 'Two Hearts']);
+    // Leaving something out is still a request.
+    expect((await ask('A comedy', 'No romance')).titles.sort()).toEqual([
+      'Bakery',
+      'No Clock',
+    ]);
+  });
   it('still finds titles and directors', async () => {
     const ask = await chatWith(fakeModels());
     expect((await ask('tell me about Deep')).titles[0]).toBe('Deep');

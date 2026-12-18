@@ -15,6 +15,9 @@ import {
   isEmpty,
   meets,
   readRequest,
+  smallTalk,
+  withoutSmallTalk,
+  type SmallTalk,
   type Unclear,
   type Wish,
 } from './requests.js';
@@ -34,6 +37,13 @@ const questions: Record<Unclear, string> = {
   conflict:
     'Those limits contradict each other, so no film could match. Which one matters most?',
   newest: 'Those are already the newest films available to you.',
+};
+const courtesies: Record<SmallTalk, string> = {
+  hello: `Hello! ${purpose}`,
+  thanks: 'You’re welcome! Ask me any time for another story, genre or mood.',
+  ok: 'Great! To keep looking, tell me a genre, a mood or a maximum length.',
+  no: 'No problem. I’m here if you’d like another suggestion.',
+  bye: 'Goodbye! Enjoy your film.',
 };
 interface Found {
   movies: Movie[];
@@ -80,21 +90,22 @@ export function freeChat({
       ...(reasons ? { reasons } : {}),
       sources,
     });
-    const asked = input.messages
+    const written = input.messages
       .filter((m) => m.role === 'user')
       .map((m) => m.content);
-    const text = asked.at(-1)!;
+    const courtesy = smallTalk(written.at(-1)!);
+    if (courtesy) return answer(courtesies[courtesy]);
     const eligible = await read(viewer);
     const titled = (question: string) =>
       eligible
         .filter((m) => asksAbout(question, m.title))
         .sort((a, b) => b.title.length - a.title.length)[0];
-    if (
-      /^\W*(?:hi|hello|hey|thanks|thank you|good (?:morning|evening))\b[\s\p{P}]*(?:there|again)?[\s\p{P}]*$/iu.test(
-        text,
-      )
-    )
-      return answer(`Hello! ${purpose}`);
+    const asked = written
+      .filter((question) => !smallTalk(question))
+      .map((question) =>
+        titled(question) ? question : withoutSmallTalk(question),
+      );
+    const text = asked.at(-1)!;
     const film = titled(text);
     if (
       /\b(?:news|headlines?)\b(?! (?:anchor|reporter|presenter|room|crew|team))/i.test(

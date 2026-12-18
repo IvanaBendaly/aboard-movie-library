@@ -184,6 +184,12 @@ const labels: Record<string, [string, string, string, string]> = {
     'Sonido de los avances',
     'Ton der Vorschau',
   ],
+  'Preview volume': [
+    'مستوى صوت المعاينات',
+    'Volume des aperçus',
+    'Volumen de los avances',
+    'Lautstärke der Vorschau',
+  ],
   'Mute all previews': [
     'كتم صوت كل المعاينات',
     'Couper le son de tous les aperçus',

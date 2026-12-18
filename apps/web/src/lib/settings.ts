@@ -10,6 +10,7 @@ const settingsSchema = z.object({
   calm: z.boolean().catch(false),
   previews: z.boolean().catch(true),
   sound: z.boolean().catch(true),
+  volume: z.number().min(5).max(100).catch(50),
 });
 export type Settings = z.infer<typeof settingsSchema>;
 const key = 'frame-settings';
