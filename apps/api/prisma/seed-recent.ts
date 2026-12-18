@@ -41,6 +41,7 @@ export async function seedRecent(db: PrismaClient) {
           update: {},
         }),
       ),
+      { maxWait: 30_000, timeout: 120_000 },
     );
   }
   return rows.length;
