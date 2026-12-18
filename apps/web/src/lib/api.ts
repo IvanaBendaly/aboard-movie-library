@@ -31,6 +31,7 @@ export class ApiError extends Error {
   }
 }
 export const sessionEvents = new EventTarget();
+const apiBase = import.meta.env.VITE_API_URL ?? '/api';
 export async function request<T>(
   path: string,
   schema: z.ZodType<T>,
@@ -38,7 +39,7 @@ export async function request<T>(
 ): Promise<T> {
   let response: Response;
   try {
-    response = await fetch(`/api${path}`, {
+    response = await fetch(`${apiBase}${path}`, {
       ...options,
       credentials: 'include',
       headers: {
