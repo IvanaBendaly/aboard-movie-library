@@ -67,7 +67,8 @@ export function createApp(
       // The hosted UI and API are separate origins. Secure cross-origin
       // requests require SameSite=None; origin validation still protects
       // state-changing requests.
-      sameSite: (config.NODE_ENV === 'production' ? 'none' : 'lax') as const,
+      sameSite:
+        config.NODE_ENV === 'production' ? ('none' as const) : ('lax' as const),
       path: '/',
     };
   const token = (req: express.Request): string | undefined => {
