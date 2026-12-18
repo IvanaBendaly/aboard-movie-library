@@ -1,0 +1,77 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+}
+enum Role {
+  MEMBER
+  ADMIN
+}
+enum LibraryStatus {
+  WATCHLIST
+  WATCHED
+}
+model User {
+  id           String @id @default(uuid()) @db.Uuid
+  email        String @unique @db.VarChar(254)
+  passwordHash String
+  dateOfBirth  DateTime @db.Date
+  role         Role @default(MEMBER)
+  createdAt    DateTime @default(now())
+  sessions     Session[]
+  watchlist    WatchlistEntry[]
+}
+model Session {
+  tokenHash String @id @db.Char(64)
+  userId    String @db.Uuid
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  @@index([userId])
+  @@index([expiresAt])
+}
+model Movie {
+  id             String @id @default(uuid()) @db.Uuid
+  seedKey        String? @unique
+  title          String @db.VarChar(200)
+  year           Int
+  director       String? @db.VarChar(200)
+  genres         String[]
+  synopsis       String @default("")
+  runtimeMinutes Int?
+  minimumAge     Int?
+  posterUrl      String? @db.VarChar(2048)
+  backdropUrl    String? @db.VarChar(2048)
+  artworkCredit  String? @db.VarChar(1000)
+  artworkSource  String? @db.VarChar(2048)
+  editorialPick  Boolean @default(false)
+  watchUrl       String? @db.VarChar(2048)
+  trailerUrl     String? @db.VarChar(2048)
+  // Filled in by the server's own language model. A null "taggedAt" means the
+  // current text still has to be read. Once an admin has reviewed the moods,
+  // even if they chose none, only the keywords are filled in.
+  moods          String[] @default([])
+  keywords       String[] @default([])
+  taggedAt       DateTime?
+  moodsReviewedAt DateTime?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  watchlists     WatchlistEntry[]
+  @@index([minimumAge])
+  @@index([year, id])
+  @@index([title, id])
+  @@index([genres], type: Gin)
+  @@index([moods], type: Gin)
+}
+model WatchlistEntry {
+  status    LibraryStatus @default(WATCHLIST)
+  userId    String @db.Uuid
+  movieId   String @db.Uuid
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  movie     Movie @relation(fields: [movieId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  @@id([userId, movieId])
+  @@index([movieId])
+  @@index([userId, createdAt])
+}

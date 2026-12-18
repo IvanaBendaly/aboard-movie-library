@@ -1,0 +1,43 @@
+{
+  "name": "@frame/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@frame/contracts": "0.1.0",
+    "@hookform/resolvers": "^7.0.22",
+    "@radix-ui/react-dialog": "^1.3.6",
+    "@radix-ui/react-slot": "^1.5.4",
+    "@tanstack/react-query": "^5.108.8",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.94.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-hook-form": "^7.93.0",
+    "react-router-dom": "^7.18.8",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "jsdom": "^31.3.0",
+    "msw": "^3.0.11",
+    "tailwindcss": "^4.3.5",
+    "vite": "^7.2.2",
+    "vitest": "^5.1.2"
+  }
+}

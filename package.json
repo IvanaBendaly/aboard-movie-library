@@ -1,0 +1,42 @@
+{
+  "name": "frame",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "npm run build -w @frame/contracts && concurrently \"npm run dev -w @frame/api\" \"npm run dev -w @frame/web\"",
+    "build": "npm run build -w @frame/contracts && npm run build -w @frame/api && npm run build -w @frame/web",
+    "typecheck": "npm run build -w @frame/contracts && npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "npm run build -w @frame/contracts && npm run test -w @frame/api && npm run test -w @frame/web",
+    "test:integration": "npm run build -w @frame/contracts && npm run test:integration -w @frame/api",
+    "db:generate": "npm run db:generate -w @frame/api",
+    "db:migrate": "npm run db:migrate -w @frame/api",
+    "db:seed": "npm run build -w @frame/contracts && npm run db:seed -w @frame/api",
+    "db:seed:recent": "npm run build -w @frame/contracts && npm run db:seed:recent -w @frame/api",
+    "test:web": "npm run build -w @frame/contracts && npm run test -w @frame/web"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "eslint": "^9.39.0",
+    "typescript-eslint": "^8.48.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3",
+    "concurrently": "^9.2.1",
+    "globals": "^16.5.0"
+  },
+  "type": "module",
+  "overrides": {
+    "@prisma/config": {
+      "effect": "3.22.1"
+    }
+  }
+}

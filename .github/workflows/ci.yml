@@ -1,0 +1,53 @@
+name: checks
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: frame
+          POSTGRES_PASSWORD: ci-only-password
+          POSTGRES_DB: frame_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U frame -d frame_test"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://frame:ci-only-password@localhost:5432/frame_test
+      TEST_DATABASE_URL: postgresql://frame:ci-only-password@localhost:5432/frame_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run db:generate
+      - run: npm run db:migrate
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm test
+      - run: npm run test:integration
+      - run: npm run build
+  docker-smoke:
+    runs-on: ubuntu-latest
+    env:
+      POSTGRES_PASSWORD: ci-only-container-password
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose config --quiet
+      - run: docker compose up --build -d --wait --wait-timeout 180
+      - run: docker compose run --rm tools npm run db:seed
+      - name: Check same-origin frontend and API
+        run: |
+          curl --fail http://localhost:8080/api/ready
+          curl --fail http://localhost:8080/library | grep 'id="root"'
+          curl --fail -c /tmp/frame-cookies -H 'Origin: http://localhost:8080' -H 'Content-Type: application/json' -d '{"email":"ci@example.com","password":"ci-only-long-password","dateOfBirth":"1990-01-01"}' http://localhost:8080/api/auth/register
+          curl --fail -b /tmp/frame-cookies http://localhost:8080/api/auth/me
+      - if: failure()
+        run: docker compose logs --tail=100
+      - if: always()
+        run: docker compose down -v

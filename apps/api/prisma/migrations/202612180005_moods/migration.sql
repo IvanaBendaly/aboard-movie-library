@@ -1,0 +1,5 @@
+ALTER TABLE "Movie"
+  ADD COLUMN "moods" TEXT[] NOT NULL DEFAULT ARRAY[]::TEXT[],
+  ADD COLUMN "keywords" TEXT[] NOT NULL DEFAULT ARRAY[]::TEXT[],
+  ADD COLUMN "taggedAt" TIMESTAMP(3);
+CREATE INDEX "Movie_moods_idx" ON "Movie" USING GIN ("moods");

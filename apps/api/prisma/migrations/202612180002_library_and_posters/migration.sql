@@ -1,0 +1,3 @@
+CREATE TYPE "LibraryStatus" AS ENUM ('WATCHLIST', 'WATCHED');
+ALTER TABLE "Movie" ADD COLUMN "posterUrl" VARCHAR(2048);
+ALTER TABLE "WatchlistEntry" ADD COLUMN "status" "LibraryStatus" NOT NULL DEFAULT 'WATCHLIST';

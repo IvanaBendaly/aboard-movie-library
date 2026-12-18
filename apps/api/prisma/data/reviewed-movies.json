@@ -1,0 +1,206 @@
+[
+  {
+    "seedKey": "frame-reviewed-general-1926",
+    "title": "The General",
+    "year": 1926,
+    "director": "Buster Keaton, Clyde Bruckman",
+    "genres": [
+      "Comedy",
+      "Adventure",
+      "Romance"
+    ],
+    "runtimeMinutes": 75,
+    "synopsis": "A determined railway engineer sets off after his stolen locomotive in a chase filled with daring stunts and perfectly timed mishaps.",
+    "minimumAge": 0,
+    "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/The_general_movie_poster.jpg/500px-The_general_movie_poster.jpg",
+    "backdropUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/The_General_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "artworkCredit": "Alvan \"Hap\" Hadley (1895–1976) (signed) · Public domain (United States) · Wikimedia Commons",
+    "artworkSource": "https://commons.wikimedia.org/wiki/File:The_general_movie_poster.jpg",
+    "editorialPick": true,
+    "review": {
+      "reviewedAt": "2026-12-18",
+      "basis": "Published U classification",
+      "source": "https://www.intofilm.org/films/2989",
+      "editionNote": "Original film / edition linked by source"
+    },
+    "addedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "seedKey": "frame-reviewed-sherlock-1924",
+    "title": "Sherlock Jr.",
+    "year": 1924,
+    "director": "Buster Keaton",
+    "genres": [
+      "Comedy",
+      "Mystery",
+      "Fantasy"
+    ],
+    "runtimeMinutes": 45,
+    "synopsis": "A cinema projectionist dreams his way into the screen, becoming a detective in a world where the rules of reality no longer apply.",
+    "minimumAge": 0,
+    "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Sherlock_jr_poster.jpg/500px-Sherlock_jr_poster.jpg",
+    "backdropUrl": null,
+    "artworkCredit": "Unknown authorUnknown author · Public domain (United States) · Wikimedia Commons",
+    "artworkSource": "https://commons.wikimedia.org/wiki/File:Sherlock_jr_poster.jpg",
+    "editorialPick": true,
+    "review": {
+      "reviewedAt": "2026-12-18",
+      "basis": "Published U classification",
+      "source": "https://player.bfi.org.uk/subscription/film/watch-sherlock-jr-1924-online",
+      "editionNote": "Original 1924 film, not the 2025 R.E.M. mashup"
+    },
+    "addedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "seedKey": "frame-reviewed-safety-1923",
+    "title": "Safety Last!",
+    "year": 1923,
+    "director": "Fred C. Newmeyer, Sam Taylor",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "runtimeMinutes": 73,
+    "synopsis": "A department-store clerk plans a publicity stunt to impress his sweetheart. Soon he is climbing a skyscraper with the city watching below.",
+    "minimumAge": 0,
+    "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Safety_last_poster.jpg/500px-Safety_last_poster.jpg",
+    "backdropUrl": null,
+    "artworkCredit": "Unknown authorUnknown author · Public domain (United States) · Wikimedia Commons",
+    "artworkSource": "https://commons.wikimedia.org/wiki/File:Safety_last_poster.jpg",
+    "editorialPick": true,
+    "review": {
+      "reviewedAt": "2026-12-18",
+      "basis": "Published U classification",
+      "source": "https://www.barbican.org.uk/whats-on/2026/event/family-film-club-safety-last-live-musical-accompaniment",
+      "editionNote": "Original film / edition linked by source"
+    },
+    "addedAt": "2026-12-12T00:00:00.000Z"
+  },
+  {
+    "seedKey": "frame-reviewed-steamboat-1928",
+    "title": "Steamboat Bill, Jr.",
+    "year": 1928,
+    "director": "Charles Reisner",
+    "genres": [
+      "Comedy",
+      "Adventure",
+      "Romance"
+    ],
+    "runtimeMinutes": 70,
+    "synopsis": "A riverboat captain’s unlikely son tries to earn his father’s respect, until a storm turns the whole town into a test of courage.",
+    "minimumAge": 0,
+    "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Steamboat_bill_poster.jpg/500px-Steamboat_bill_poster.jpg",
+    "backdropUrl": null,
+    "artworkCredit": "Unknown authorUnknown author · Public domain (United States) · Wikimedia Commons",
+    "artworkSource": "https://commons.wikimedia.org/wiki/File:Steamboat_bill_poster.jpg",
+    "editorialPick": false,
+    "review": {
+      "reviewedAt": "2026-12-18",
+      "basis": "Published U classification",
+      "source": "https://player.bfi.org.uk/subscription/film/watch-steamboat-bill-jr-1928-online",
+      "editionNote": "Original film / edition linked by source"
+    },
+    "addedAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "seedKey": "frame-reviewed-kid-1921",
+    "title": "The Kid",
+    "year": 1921,
+    "director": "Charlie Chaplin",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "runtimeMinutes": 53,
+    "synopsis": "A wandering man and the child he raises build a life together, finding warmth and mischief amid the hardships of the city.",
+    "minimumAge": 0,
+    "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/CC_The_Kid_1921.jpg/500px-CC_The_Kid_1921.jpg",
+    "backdropUrl": null,
+    "artworkCredit": "Unknown authorUnknown author · Public domain (United States) · Wikimedia Commons",
+    "artworkSource": "https://commons.wikimedia.org/wiki/File:CC_The_Kid_1921.jpg",
+    "editorialPick": true,
+    "review": {
+      "reviewedAt": "2026-12-18",
+      "basis": "Published U classification",
+      "source": "https://arnolfini.org.uk/whatson/the-kid-1921-2/",
+      "editionNote": "53-minute rerelease listed by screening venue"
+    },
+    "addedAt": "2026-12-14T00:00:00.000Z"
+  },
+  {
+    "seedKey": "frame-reviewed-gold-1925",
+    "title": "The Gold Rush",
+    "year": 1925,
+    "director": "Charlie Chaplin",
+    "genres": [
+      "Comedy",
+      "Adventure",
+      "Romance"
+    ],
+    "runtimeMinutes": 88,
+    "synopsis": "In the snowy Klondike, a lone prospector searches for fortune while hunger, wild weather and an unexpected romance complicate his plans.",
+    "minimumAge": 0,
+    "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Gold_rush_poster.jpg/500px-Gold_rush_poster.jpg",
+    "backdropUrl": null,
+    "artworkCredit": "Charles Chaplin Productions / United Artists · Public domain (United States) · Wikimedia Commons",
+    "artworkSource": "https://commons.wikimedia.org/wiki/File:Gold_rush_poster.jpg",
+    "editorialPick": true,
+    "review": {
+      "reviewedAt": "2026-12-18",
+      "basis": "Published U classification",
+      "source": "https://whatson.bfi.org.uk/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=gold-rush",
+      "editionNote": "88-minute restored silent edition listed by BFI"
+    },
+    "addedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "seedKey": "frame-reviewed-circus-1928",
+    "title": "The Circus",
+    "year": 1928,
+    "director": "Charlie Chaplin",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "runtimeMinutes": 72,
+    "synopsis": "A runaway accidentally becomes the star of a circus, where his unplanned antics are funnier than anything he can do on cue.",
+    "minimumAge": 0,
+    "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Circus_%281928%29_-_Hap_Hadley_poster.jpg/500px-The_Circus_%281928%29_-_Hap_Hadley_poster.jpg",
+    "backdropUrl": null,
+    "artworkCredit": "Hap Hadley · Public domain (United States) · Wikimedia Commons",
+    "artworkSource": "https://commons.wikimedia.org/wiki/File:The_Circus_(1928)_-_Hap_Hadley_poster.jpg",
+    "editorialPick": false,
+    "review": {
+      "reviewedAt": "2026-12-18",
+      "basis": "TCM TV-G",
+      "source": "https://www.tcm.com/watchtcm/titles/324721",
+      "editionNote": "Original film / edition linked by source"
+    },
+    "addedAt": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "seedKey": "frame-reviewed-week-1920",
+    "title": "One Week",
+    "year": 1920,
+    "director": "Buster Keaton, Edward F. Cline",
+    "genres": [
+      "Comedy",
+      "Short"
+    ],
+    "runtimeMinutes": 22,
+    "synopsis": "Newlyweds assemble their first home from a kit. Sabotaged instructions turn a simple building project into a week of architectural surprises.",
+    "minimumAge": 0,
+    "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Buster_keaton_one_week_poster.jpg/500px-Buster_keaton_one_week_poster.jpg",
+    "backdropUrl": null,
+    "artworkCredit": "Metro Pictures · Public domain (United States) · Wikimedia Commons",
+    "artworkSource": "https://commons.wikimedia.org/wiki/File:Buster_keaton_one_week_poster.jpg",
+    "editorialPick": false,
+    "review": {
+      "reviewedAt": "2026-12-18",
+      "basis": "Published U classification",
+      "source": "https://www.wjec.co.uk/media/t3rdrare/al-films-set-for-study-first-assessment-2025.pdf",
+      "editionNote": "Original film / edition linked by source"
+    },
+    "addedAt": "2026-12-17T00:00:00.000Z"
+  }
+]

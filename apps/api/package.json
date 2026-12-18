@@ -1,0 +1,44 @@
+{
+  "name": "@frame/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=.env src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node --env-file-if-exists=.env dist/server.js",
+    "typecheck": "tsc --noEmit -p tsconfig.test.json",
+    "test": "vitest run tests/unit.test.ts tests/ai.test.ts tests/chat.test.ts",
+    "test:integration": "vitest run --no-file-parallelism tests/integration.test.ts tests/ai.integration.test.ts",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate deploy",
+    "db:seed": "tsx --env-file-if-exists=.env prisma/seed.ts",
+    "db:seed:recent": "tsx --env-file-if-exists=.env prisma/seed-recent.ts",
+    "evaluate:chat": "tsx --env-file-if-exists=.env scripts/evaluate-chat.ts",
+    "admin:promote": "tsx --env-file-if-exists=.env scripts/promote-admin.ts",
+    "sessions:prune": "tsx --env-file-if-exists=.env scripts/prune-sessions.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "@frame/contracts": "0.1.0",
+    "@huggingface/transformers": "^4.3.2",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.9",
+    "@types/express": "^5.0.5",
+    "@types/node": "^22.19.0",
+    "@types/supertest": "^6.0.3",
+    "prisma": "^7.10.1",
+    "supertest": "^7.1.4",
+    "tsx": "^4.20.6",
+    "vitest": "^5.1.2"
+  }
+}

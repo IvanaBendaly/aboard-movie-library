@@ -1,0 +1,8 @@
+{
+  "source": "https://github.com/prust/wikipedia-movie-data",
+  "file": "movies-2020s.json",
+  "retrievedOn": "2026-12-18",
+  "sha256": "505f0f56ecdca7a2643fb3a811399b885f837e2cbfa9ee95a24b9018073e3eb3",
+  "count": 220,
+  "selection": "First 220 unique Wikipedia hrefs ordered by year and English title. Only factual title/year/genre fields retained. No posters or article extracts copied."
+}

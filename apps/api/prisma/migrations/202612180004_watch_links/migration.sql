@@ -1,0 +1,3 @@
+ALTER TABLE "Movie"
+  ADD COLUMN "watchUrl" VARCHAR(2048),
+  ADD COLUMN "trailerUrl" VARCHAR(2048);

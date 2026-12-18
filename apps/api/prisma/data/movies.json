@@ -1,0 +1,1542 @@
+[
+  {
+    "seedKey": "wikipedia:2_Hearts_(film)",
+    "title": "2 Hearts",
+    "year": 2020,
+    "genres": ["Drama", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/2_Hearts_(film)"
+  },
+  {
+    "seedKey": "wikipedia:7500_(film)",
+    "title": "7500",
+    "year": 2020,
+    "genres": ["Action", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/7500_(film)"
+  },
+  {
+    "seedKey": "wikipedia:A_Babysitter%27s_Guide_to_Monster_Hunting",
+    "title": "A Babysitter's Guide to Monster Hunting",
+    "year": 2020,
+    "genres": ["Comedy", "Fantasy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/A_Babysitter%27s_Guide_to_Monster_Hunting"
+  },
+  {
+    "seedKey": "wikipedia:A_Fall_from_Grace",
+    "title": "A Fall from Grace",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/A_Fall_from_Grace"
+  },
+  {
+    "seedKey": "wikipedia:A_Nice_Girl_Like_You",
+    "title": "A Nice Girl Like You",
+    "year": 2020,
+    "genres": ["Comedy", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/A_Nice_Girl_Like_You"
+  },
+  {
+    "seedKey": "wikipedia:A_Rainy_Day_in_New_York",
+    "title": "A Rainy Day in New York",
+    "year": 2020,
+    "genres": ["Comedy", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/A_Rainy_Day_in_New_York"
+  },
+  {
+    "seedKey": "wikipedia:After_We_Collided",
+    "title": "After We Collided",
+    "year": 2020,
+    "genres": ["Drama", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/After_We_Collided"
+  },
+  {
+    "seedKey": "wikipedia:All_Day_and_a_Night",
+    "title": "All Day and a Night",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/All_Day_and_a_Night"
+  },
+  {
+    "seedKey": "wikipedia:All_My_Life_(2020_film)",
+    "title": "All My Life",
+    "year": 2020,
+    "genres": ["Drama", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/All_My_Life_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:All_the_Bright_Places_(film)",
+    "title": "All the Bright Places",
+    "year": 2020,
+    "genres": ["Drama", "Teen", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/All_the_Bright_Places_(film)"
+  },
+  {
+    "seedKey": "wikipedia:All_Together_Now_(2020_film)",
+    "title": "All Together Now",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/All_Together_Now_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Alone_(2020_horror_film)",
+    "title": "Alone",
+    "year": 2020,
+    "genres": ["Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alone_(2020_horror_film)"
+  },
+  {
+    "seedKey": "wikipedia:American_Pie_Presents:_Girls%27_Rules",
+    "title": "American Pie Presents: Girls' Rules",
+    "year": 2020,
+    "genres": ["Comedy", "Erotic"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/American_Pie_Presents:_Girls%27_Rules"
+  },
+  {
+    "seedKey": "wikipedia:An_American_Pickle",
+    "title": "An American Pickle",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/An_American_Pickle"
+  },
+  {
+    "seedKey": "wikipedia:Animal_Crackers_(2017_film)",
+    "title": "Animal Crackers",
+    "year": 2020,
+    "genres": ["Animated", "Comedy", "Fantasy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Animal_Crackers_(2017_film)"
+  },
+  {
+    "seedKey": "wikipedia:Antebellum_(film)",
+    "title": "Antebellum",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Antebellum_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Archenemy_(film)",
+    "title": "Archenemy",
+    "year": 2020,
+    "genres": ["Independent", "Mystery", "Superhero", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Archenemy_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Ariana_Grande:_Excuse_Me,_I_Love_You",
+    "title": "Ariana Grande: Excuse Me, I Love You",
+    "year": 2020,
+    "genres": ["Performance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ariana_Grande:_Excuse_Me,_I_Love_You"
+  },
+  {
+    "seedKey": "wikipedia:Arkansas_(film)",
+    "title": "Arkansas",
+    "year": 2020,
+    "genres": ["Crime", "Noir", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arkansas_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Artemis_Fowl_(film)",
+    "title": "Artemis Fowl",
+    "year": 2020,
+    "genres": ["Action", "Adventure", "Fantasy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Artemis_Fowl_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Athlete_A",
+    "title": "Athlete A",
+    "year": 2020,
+    "genres": ["Documentary"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Athlete_A"
+  },
+  {
+    "seedKey": "wikipedia:Ava_(2020_film)",
+    "title": "Ava",
+    "year": 2020,
+    "genres": ["Action", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ava_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Bad_Boys_for_Life",
+    "title": "Bad Boys for Life",
+    "year": 2020,
+    "genres": ["Action", "Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+  },
+  {
+    "seedKey": "wikipedia:Bad_Education_(2019_film)",
+    "title": "Bad Education",
+    "year": 2020,
+    "genres": ["Crime", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bad_Education_(2019_film)"
+  },
+  {
+    "seedKey": "wikipedia:Bad_Hair_(2020_film)",
+    "title": "Bad Hair",
+    "year": 2020,
+    "genres": ["Comedy", "Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bad_Hair_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Becky_(2020_film)",
+    "title": "Becky",
+    "year": 2020,
+    "genres": ["Action", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Becky_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Big_Time_Adolescence",
+    "title": "Big Time Adolescence",
+    "year": 2020,
+    "genres": ["Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Big_Time_Adolescence"
+  },
+  {
+    "seedKey": "wikipedia:Bill_%26_Ted_Face_the_Music",
+    "title": "Bill & Ted Face the Music",
+    "year": 2020,
+    "genres": ["Comedy", "Science Fiction"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bill_%26_Ted_Face_the_Music"
+  },
+  {
+    "seedKey": "wikipedia:Birds_of_Prey_(2020_film)",
+    "title": "Birds of Prey",
+    "year": 2020,
+    "genres": ["Superhero"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Birds_of_Prey_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Black_Bear_(film)",
+    "title": "Black Bear",
+    "year": 2020,
+    "genres": ["Comedy", "Drama", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Bear_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Black_Beauty_(2020_film)",
+    "title": "Black Beauty",
+    "year": 2020,
+    "genres": ["Adventure", "Drama", "Family"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Beauty_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Black_Box_(2020_film)",
+    "title": "Black Box",
+    "year": 2020,
+    "genres": ["Horror", "Science Fiction"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Box_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Black_Is_King",
+    "title": "Black Is King",
+    "year": 2020,
+    "genres": ["Musical"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Is_King"
+  },
+  {
+    "seedKey": "wikipedia:Blackbird_(2019_film)",
+    "title": "Blackbird",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blackbird_(2019_film)"
+  },
+  {
+    "seedKey": "wikipedia:Blood_and_Money",
+    "title": "Blood and Money",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blood_and_Money"
+  },
+  {
+    "seedKey": "wikipedia:Bloodshot_(film)",
+    "title": "Bloodshot",
+    "year": 2020,
+    "genres": ["Superhero"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bloodshot_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Body_Cam_(film)",
+    "title": "Body Cam",
+    "year": 2020,
+    "genres": ["Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Body_Cam_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Books_of_Blood_(film)",
+    "title": "Books of Blood",
+    "year": 2020,
+    "genres": ["Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Books_of_Blood_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Borat_Subsequent_Moviefilm",
+    "title": "Borat Subsequent Moviefilm",
+    "year": 2020,
+    "genres": ["Comedy", "Satire"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borat_Subsequent_Moviefilm"
+  },
+  {
+    "seedKey": "wikipedia:Boys_State_(film)",
+    "title": "Boys State",
+    "year": 2020,
+    "genres": ["Documentary"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boys_State_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Brahms:_The_Boy_II",
+    "title": "Brahms: The Boy II",
+    "year": 2020,
+    "genres": ["Horror", "Supernatural"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brahms:_The_Boy_II"
+  },
+  {
+    "seedKey": "wikipedia:Braking_for_Whales",
+    "title": "Braking for Whales",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Braking_for_Whales"
+  },
+  {
+    "seedKey": "wikipedia:Breach_(2020_film)",
+    "title": "Breach",
+    "year": 2020,
+    "genres": ["Action", "Horror", "Science Fiction"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Breach_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Buddy_Games",
+    "title": "Buddy Games",
+    "year": 2020,
+    "genres": ["Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buddy_Games"
+  },
+  {
+    "seedKey": "wikipedia:Capone_(2020_film)",
+    "title": "Capone",
+    "year": 2020,
+    "genres": ["Drama", "Biography"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Capone_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Cats_%26_Dogs_3:_Paws_Unite!",
+    "title": "Cats & Dogs 3: Paws Unite!",
+    "year": 2020,
+    "genres": ["Action", "Comedy", "Spy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cats_%26_Dogs_3:_Paws_Unite!"
+  },
+  {
+    "seedKey": "wikipedia:Centigrade_(2020_film)",
+    "title": "Centigrade",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Centigrade_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Charm_City_Kings",
+    "title": "Charm City Kings",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charm_City_Kings"
+  },
+  {
+    "seedKey": "wikipedia:Chemical_Hearts",
+    "title": "Chemical Hearts",
+    "year": 2020,
+    "genres": ["Drama", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chemical_Hearts"
+  },
+  {
+    "seedKey": "wikipedia:Chick_Fight",
+    "title": "Chick Fight",
+    "year": 2020,
+    "genres": ["Action", "Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chick_Fight"
+  },
+  {
+    "seedKey": "wikipedia:Clouds_(2020_film)",
+    "title": "Clouds",
+    "year": 2020,
+    "genres": ["Drama", "Musical", "Teen", "Biography", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clouds_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Coffee_%26_Kareem",
+    "title": "Coffee & Kareem",
+    "year": 2020,
+    "genres": ["Action", "Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coffee_%26_Kareem"
+  },
+  {
+    "seedKey": "wikipedia:Come_Play",
+    "title": "Come Play",
+    "year": 2020,
+    "genres": ["Horror", "Short", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Come_Play"
+  },
+  {
+    "seedKey": "wikipedia:Corona_Zombies",
+    "title": "Corona Zombies",
+    "year": 2020,
+    "genres": ["Comedy", "Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Corona_Zombies"
+  },
+  {
+    "seedKey": "wikipedia:Critical_Thinking_(film)",
+    "title": "Critical Thinking",
+    "year": 2020,
+    "genres": ["Drama", "Biography"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Critical_Thinking_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Cut_Throat_City",
+    "title": "Cut Throat City",
+    "year": 2020,
+    "genres": ["Action"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cut_Throat_City"
+  },
+  {
+    "seedKey": "wikipedia:Da_5_Bloods",
+    "title": "Da 5 Bloods",
+    "year": 2020,
+    "genres": ["Drama", "War"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Da_5_Bloods"
+  },
+  {
+    "seedKey": "wikipedia:Dangerous_Lies_(2020_film)",
+    "title": "Dangerous Lies",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dangerous_Lies_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Death_of_Me_(film)",
+    "title": "Death of Me",
+    "year": 2020,
+    "genres": ["Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Death_of_Me_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Deep_Blue_Sea_3",
+    "title": "Deep Blue Sea 3",
+    "year": 2020,
+    "genres": ["Horror", "Science Fiction"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Deep_Blue_Sea_3"
+  },
+  {
+    "seedKey": "wikipedia:Desperados_(film)",
+    "title": "Desperados",
+    "year": 2020,
+    "genres": ["Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Desperados_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Dolittle_(film)",
+    "title": "Dolittle",
+    "year": 2020,
+    "genres": ["Adventure", "Fantasy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dolittle_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Downhill_(2020_film)",
+    "title": "Downhill",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Downhill_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Dreamland_(2019_American_film)",
+    "title": "Dreamland",
+    "year": 2020,
+    "genres": ["Thriller", "Historical"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dreamland_(2019_American_film)"
+  },
+  {
+    "seedKey": "wikipedia:Emma_(2020_film)",
+    "title": "Emma",
+    "year": 2020,
+    "genres": ["Comedy", "Historical", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Emma_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Enola_Holmes_(film)",
+    "title": "Enola Holmes",
+    "year": 2020,
+    "genres": ["Mystery"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Enola_Holmes_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Eurovision_Song_Contest:_The_Story_of_Fire_Saga",
+    "title": "Eurovision Song Contest: The Story of Fire Saga",
+    "year": 2020,
+    "genres": ["Comedy", "Musical"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest:_The_Story_of_Fire_Saga"
+  },
+  {
+    "seedKey": "wikipedia:Evil_Eye_(2020_film)",
+    "title": "Evil Eye",
+    "year": 2020,
+    "genres": ["Horror", "Supernatural"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Evil_Eye_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Extraction_(2020_film)",
+    "title": "Extraction",
+    "year": 2020,
+    "genres": ["Action", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Extraction_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Fantasy_Island_(film)",
+    "title": "Fantasy Island",
+    "year": 2020,
+    "genres": ["Horror", "Supernatural"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fantasy_Island_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Farewell_Amor",
+    "title": "Farewell Amor",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Farewell_Amor"
+  },
+  {
+    "seedKey": "wikipedia:Fatal_Affair",
+    "title": "Fatal Affair",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fatal_Affair"
+  },
+  {
+    "seedKey": "wikipedia:Fatale_(film)",
+    "title": "Fatale",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fatale_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Fatima_(2020_film)",
+    "title": "Fatima",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fatima_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Fatman_(2020_film)",
+    "title": "Fatman",
+    "year": 2020,
+    "genres": ["Action", "Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fatman_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Feel_the_Beat_(film)",
+    "title": "Feel the Beat",
+    "year": 2020,
+    "genres": ["Comedy", "Dance", "Drama", "Family"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Feel_the_Beat_(film)"
+  },
+  {
+    "seedKey": "wikipedia:First_Cow_(film)",
+    "title": "First Cow",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/First_Cow_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Folklore:_The_Long_Pond_Studio_Sessions",
+    "title": "Folklore: The Long Pond Studio Sessions",
+    "year": 2020,
+    "genres": ["Documentary", "Performance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Folklore:_The_Long_Pond_Studio_Sessions"
+  },
+  {
+    "seedKey": "wikipedia:Freaky_(film)",
+    "title": "Freaky",
+    "year": 2020,
+    "genres": ["Comedy", "Slasher"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Freaky_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Friendsgiving_(film)",
+    "title": "Friendsgiving",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Friendsgiving_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Ghosts_of_War_(2020_film)",
+    "title": "Ghosts of War",
+    "year": 2020,
+    "genres": ["Horror", "Supernatural"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ghosts_of_War_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Godmothered",
+    "title": "Godmothered",
+    "year": 2020,
+    "genres": ["Comedy", "Drama", "Fantasy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Godmothered"
+  },
+  {
+    "seedKey": "wikipedia:Greenland_(film)",
+    "title": "Greenland",
+    "year": 2020,
+    "genres": ["Disaster", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Greenland_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Gretel_%26_Hansel",
+    "title": "Gretel & Hansel",
+    "year": 2020,
+    "genres": ["Fantasy", "Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gretel_%26_Hansel"
+  },
+  {
+    "seedKey": "wikipedia:Greyhound_(film)",
+    "title": "Greyhound",
+    "year": 2020,
+    "genres": ["War"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Greyhound_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Guest_House_(2020_film)",
+    "title": "Guest House",
+    "year": 2020,
+    "genres": ["Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guest_House_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Guns_Akimbo",
+    "title": "Guns Akimbo",
+    "year": 2020,
+    "genres": ["Action", "Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guns_Akimbo"
+  },
+  {
+    "seedKey": "wikipedia:Half_Brothers",
+    "title": "Half Brothers",
+    "year": 2020,
+    "genres": ["Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Half_Brothers"
+  },
+  {
+    "seedKey": "wikipedia:Hamilton_(2020_film)",
+    "title": "Hamilton",
+    "year": 2020,
+    "genres": ["Drama", "Historical", "Musical"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hamilton_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Happiest_Season",
+    "title": "Happiest Season",
+    "year": 2020,
+    "genres": ["Comedy", "Drama", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Happiest_Season"
+  },
+  {
+    "seedKey": "wikipedia:Hard_Kill",
+    "title": "Hard Kill",
+    "year": 2020,
+    "genres": ["Action", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hard_Kill"
+  },
+  {
+    "seedKey": "wikipedia:Hillbilly_Elegy_(film)",
+    "title": "Hillbilly Elegy",
+    "year": 2020,
+    "genres": ["Drama", "War"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hillbilly_Elegy_(film)"
+  },
+  {
+    "seedKey": "wikipedia:His_House",
+    "title": "His House",
+    "year": 2020,
+    "genres": ["Horror", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/His_House"
+  },
+  {
+    "seedKey": "wikipedia:Holidate",
+    "title": "Holidate",
+    "year": 2020,
+    "genres": ["Comedy", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Holidate"
+  },
+  {
+    "seedKey": "wikipedia:Honest_Thief",
+    "title": "Honest Thief",
+    "year": 2020,
+    "genres": ["Action", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Honest_Thief"
+  },
+  {
+    "seedKey": "wikipedia:Horse_Girl",
+    "title": "Horse Girl",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Horse_Girl"
+  },
+  {
+    "seedKey": "wikipedia:Hubie_Halloween",
+    "title": "Hubie Halloween",
+    "year": 2020,
+    "genres": ["Comedy", "Horror", "Mystery"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hubie_Halloween"
+  },
+  {
+    "seedKey": "wikipedia:Hunter_Hunter_(film)",
+    "title": "Hunter Hunter",
+    "year": 2020,
+    "genres": ["Horror", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hunter_Hunter_(film)"
+  },
+  {
+    "seedKey": "wikipedia:I_Met_a_Girl_(film)",
+    "title": "I Met a Girl",
+    "year": 2020,
+    "genres": ["Drama", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/I_Met_a_Girl_(film)"
+  },
+  {
+    "seedKey": "wikipedia:I_Still_Believe_(film)",
+    "title": "I Still Believe",
+    "year": 2020,
+    "genres": ["Drama", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/I_Still_Believe_(film)"
+  },
+  {
+    "seedKey": "wikipedia:I%27m_Thinking_of_Ending_Things",
+    "title": "I'm Thinking of Ending Things",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/I%27m_Thinking_of_Ending_Things"
+  },
+  {
+    "seedKey": "wikipedia:I%27m_Your_Woman_(film)",
+    "title": "I'm Your Woman",
+    "year": 2020,
+    "genres": ["Crime", "Noir"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/I%27m_Your_Woman_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Impractical_Jokers:_The_Movie",
+    "title": "Impractical Jokers: The Movie",
+    "year": 2020,
+    "genres": ["Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Impractical_Jokers:_The_Movie"
+  },
+  {
+    "seedKey": "wikipedia:Inherit_the_Viper",
+    "title": "Inherit the Viper",
+    "year": 2020,
+    "genres": ["Crime", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Inherit_the_Viper"
+  },
+  {
+    "seedKey": "wikipedia:Inheritance_(2020_film)",
+    "title": "Inheritance",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Inheritance_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Irresistible_(2020_film)",
+    "title": "Irresistible",
+    "year": 2020,
+    "genres": ["Comedy", "Political"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Irresistible_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Jingle_Jangle:_A_Christmas_Journey",
+    "title": "Jingle Jangle: A Christmas Journey",
+    "year": 2020,
+    "genres": ["Fantasy", "Musical"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jingle_Jangle:_A_Christmas_Journey"
+  },
+  {
+    "seedKey": "wikipedia:Jiu_Jitsu_(film)",
+    "title": "Jiu Jitsu",
+    "year": 2020,
+    "genres": ["Martial Arts", "Science Fiction"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jiu_Jitsu_(film)"
+  },
+  {
+    "seedKey": "wikipedia:John_Henry_(2020_film)",
+    "title": "John Henry",
+    "year": 2020,
+    "genres": ["Drama", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/John_Henry_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Jungleland_(film)",
+    "title": "Jungleland",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jungleland_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Kajillionaire",
+    "title": "Kajillionaire",
+    "year": 2020,
+    "genres": ["Comedy", "Crime", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kajillionaire"
+  },
+  {
+    "seedKey": "wikipedia:Killian_%26_the_Comeback_Kids",
+    "title": "Killian & the Comeback Kids",
+    "year": 2020,
+    "genres": ["Musical"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Killian_%26_the_Comeback_Kids"
+  },
+  {
+    "seedKey": "wikipedia:Let_Him_Go",
+    "title": "Let Him Go",
+    "year": 2020,
+    "genres": ["Western"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Let_Him_Go"
+  },
+  {
+    "seedKey": "wikipedia:Let_Them_All_Talk_(film)",
+    "title": "Let Them All Talk",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Let_Them_All_Talk_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Life_in_a_Year",
+    "title": "Life in a Year",
+    "year": 2020,
+    "genres": ["Drama", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Life_in_a_Year"
+  },
+  {
+    "seedKey": "wikipedia:Like_a_Boss_(film)",
+    "title": "Like a Boss",
+    "year": 2020,
+    "genres": ["Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Like_a_Boss_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Lost_Girls_(film)",
+    "title": "Lost Girls",
+    "year": 2020,
+    "genres": ["Drama", "Mystery"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lost_Girls_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Lost_Girls_%26_Love_Hotels",
+    "title": "Lost Girls & Love Hotels",
+    "year": 2020,
+    "genres": ["Drama", "Erotic", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lost_Girls_%26_Love_Hotels"
+  },
+  {
+    "seedKey": "wikipedia:Lost_Transmissions",
+    "title": "Lost Transmissions",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lost_Transmissions"
+  },
+  {
+    "seedKey": "wikipedia:Love_and_Monsters_(film)",
+    "title": "Love and Monsters",
+    "year": 2020,
+    "genres": ["Adventure"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Love_and_Monsters_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Love_Wedding_Repeat",
+    "title": "Love Wedding Repeat",
+    "year": 2020,
+    "genres": ["Comedy", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Love_Wedding_Repeat"
+  },
+  {
+    "seedKey": "wikipedia:Love,_Guaranteed",
+    "title": "Love, Guaranteed",
+    "year": 2020,
+    "genres": ["Comedy", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Love,_Guaranteed"
+  },
+  {
+    "seedKey": "wikipedia:Ma_Rainey%27s_Black_Bottom_(film)",
+    "title": "Ma Rainey's Black Bottom",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ma_Rainey%27s_Black_Bottom_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Magic_Camp_(film)",
+    "title": "Magic Camp",
+    "year": 2020,
+    "genres": ["Comedy", "Family", "Fantasy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Magic_Camp_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Mank",
+    "title": "Mank",
+    "year": 2020,
+    "genres": ["Drama", "Biography"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mank"
+  },
+  {
+    "seedKey": "wikipedia:Money_Plane",
+    "title": "Money Plane",
+    "year": 2020,
+    "genres": ["Action"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Money_Plane"
+  },
+  {
+    "seedKey": "wikipedia:Mulan_(2020_film)",
+    "title": "Mulan",
+    "year": 2020,
+    "genres": ["Action", "Drama", "Fantasy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mulan_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:My_Spy",
+    "title": "My Spy",
+    "year": 2020,
+    "genres": ["Comedy", "Spy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/My_Spy"
+  },
+  {
+    "seedKey": "wikipedia:Never_Rarely_Sometimes_Always",
+    "title": "Never Rarely Sometimes Always",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Never_Rarely_Sometimes_Always"
+  },
+  {
+    "seedKey": "wikipedia:News_of_the_World_(film)",
+    "title": "News of the World",
+    "year": 2020,
+    "genres": ["Western"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/News_of_the_World_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Nocturne_(2020_film)",
+    "title": "Nocturne",
+    "year": 2020,
+    "genres": ["Horror", "Supernatural"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nocturne_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:On_the_Rocks_(film)",
+    "title": "On the Rocks",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/On_the_Rocks_(film)"
+  },
+  {
+    "seedKey": "wikipedia:One_Night_in_Miami...",
+    "title": "One Night in Miami...",
+    "year": 2020,
+    "genres": ["Drama", "War"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/One_Night_in_Miami..."
+  },
+  {
+    "seedKey": "wikipedia:Onward_(film)",
+    "title": "Onward",
+    "year": 2020,
+    "genres": ["Adventure", "Animated", "Fantasy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Onward_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Over_the_Moon_(2020_film)",
+    "title": "Over the Moon",
+    "year": 2020,
+    "genres": ["Animated", "Fantasy", "Musical"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Over_the_Moon_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Palm_Springs_(2020_film)",
+    "title": "Palm Springs",
+    "year": 2020,
+    "genres": ["Comedy", "Science Fiction", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palm_Springs_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Phineas_and_Ferb_the_Movie:_Candace_Against_the_Universe",
+    "title": "Phineas and Ferb the Movie: Candace Against the Universe",
+    "year": 2020,
+    "genres": ["Animated"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Phineas_and_Ferb_the_Movie:_Candace_Against_the_Universe"
+  },
+  {
+    "seedKey": "wikipedia:Pieces_of_a_Woman",
+    "title": "Pieces of a Woman",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pieces_of_a_Woman"
+  },
+  {
+    "seedKey": "wikipedia:Possessor_(film)",
+    "title": "Possessor",
+    "year": 2020,
+    "genres": ["Horror", "Science Fiction"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Possessor_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Project_Power",
+    "title": "Project Power",
+    "year": 2020,
+    "genres": ["Action", "Science Fiction"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Project_Power"
+  },
+  {
+    "seedKey": "wikipedia:Promising_Young_Woman",
+    "title": "Promising Young Woman",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Promising_Young_Woman"
+  },
+  {
+    "seedKey": "wikipedia:Relic_(2020_film)",
+    "title": "Relic",
+    "year": 2020,
+    "genres": ["Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Relic_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Rent-A-Pal",
+    "title": "Rent-A-Pal",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rent-A-Pal"
+  },
+  {
+    "seedKey": "wikipedia:Resistance_(2020_film)",
+    "title": "Resistance",
+    "year": 2020,
+    "genres": ["Drama", "Biography"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Resistance_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Rogue_(2020_film)",
+    "title": "Rogue",
+    "year": 2020,
+    "genres": ["Action", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rogue_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Run_(2020_American_film)",
+    "title": "Run",
+    "year": 2020,
+    "genres": ["Horror", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Run_(2020_American_film)"
+  },
+  {
+    "seedKey": "wikipedia:Safety_(2020_film)",
+    "title": "Safety",
+    "year": 2020,
+    "genres": ["Drama", "Family", "Sports", "Biography"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Safety_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Scoob!",
+    "title": "Scoob!",
+    "year": 2020,
+    "genres": ["Animated", "Comedy", "Mystery"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Scoob!"
+  },
+  {
+    "seedKey": "wikipedia:Secret_Society_of_Second-Born_Royals",
+    "title": "Secret Society of Second-Born Royals",
+    "year": 2020,
+    "genres": ["Action", "Fantasy", "Superhero"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Secret_Society_of_Second-Born_Royals"
+  },
+  {
+    "seedKey": "wikipedia:Sergio_(2020_film)",
+    "title": "Sergio",
+    "year": 2020,
+    "genres": ["Drama", "Biography"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sergio_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:She_Dies_Tomorrow",
+    "title": "She Dies Tomorrow",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/She_Dies_Tomorrow"
+  },
+  {
+    "seedKey": "wikipedia:She%27s_in_Portland",
+    "title": "She's in Portland",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/She%27s_in_Portland"
+  },
+  {
+    "seedKey": "wikipedia:Shirley_(2020_film)",
+    "title": "Shirley",
+    "year": 2020,
+    "genres": ["Drama", "Biography"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shirley_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Sightless",
+    "title": "Sightless",
+    "year": 2020,
+    "genres": ["Short", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sightless"
+  },
+  {
+    "seedKey": "wikipedia:Skylines_(film)",
+    "title": "Skylines",
+    "year": 2020,
+    "genres": ["Action", "Science Fiction"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Skylines_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Sniper:_Assassin%27s_End",
+    "title": "Sniper: Assassin's End",
+    "year": 2020,
+    "genres": ["Action"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sniper:_Assassin%27s_End"
+  },
+  {
+    "seedKey": "wikipedia:Songbird_(2020_film)",
+    "title": "Songbird",
+    "year": 2020,
+    "genres": ["Science Fiction", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Songbird_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Sonic_the_Hedgehog_(film)",
+    "title": "Sonic the Hedgehog",
+    "year": 2020,
+    "genres": ["Action", "Adventure", "Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Soul_(2020_film)",
+    "title": "Soul",
+    "year": 2020,
+    "genres": ["Animated", "Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Soul_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Sound_of_Metal",
+    "title": "Sound of Metal",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sound_of_Metal"
+  },
+  {
+    "seedKey": "wikipedia:Spell_(film)",
+    "title": "Spell",
+    "year": 2020,
+    "genres": ["Horror", "Supernatural", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spell_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Spenser_Confidential",
+    "title": "Spenser Confidential",
+    "year": 2020,
+    "genres": ["Action", "Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spenser_Confidential"
+  },
+  {
+    "seedKey": "wikipedia:Spontaneous_(film)",
+    "title": "Spontaneous",
+    "year": 2020,
+    "genres": ["Comedy", "Horror", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spontaneous_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Spree_(2020_film)",
+    "title": "Spree",
+    "year": 2020,
+    "genres": ["Horror", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spree_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Spy_Intervention",
+    "title": "Spy Intervention",
+    "year": 2020,
+    "genres": ["Action", "Comedy", "Spy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spy_Intervention"
+  },
+  {
+    "seedKey": "wikipedia:Stargirl_(film)",
+    "title": "Stargirl",
+    "year": 2020,
+    "genres": ["Musical", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stargirl_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Summerland_(2020_film)",
+    "title": "Summerland",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Summerland_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:Superintelligence_(film)",
+    "title": "Superintelligence",
+    "year": 2020,
+    "genres": ["Action", "Comedy", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Superintelligence_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Survive_the_Night",
+    "title": "Survive the Night",
+    "year": 2020,
+    "genres": ["Action", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Survive_the_Night"
+  },
+  {
+    "seedKey": "wikipedia:Swallow_(2019_film)",
+    "title": "Swallow",
+    "year": 2020,
+    "genres": ["Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Swallow_(2019_film)"
+  },
+  {
+    "seedKey": "wikipedia:Sylvie%27s_Love",
+    "title": "Sylvie's Love",
+    "year": 2020,
+    "genres": ["Drama", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sylvie%27s_Love"
+  },
+  {
+    "seedKey": "wikipedia:Synchronic_(film)",
+    "title": "Synchronic",
+    "year": 2020,
+    "genres": ["Horror", "Science Fiction"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Synchronic_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Tenet_(film)",
+    "title": "Tenet",
+    "year": 2020,
+    "genres": ["Action", "Science Fiction", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tenet_(film)"
+  },
+  {
+    "seedKey": "wikipedia:Tesla_(2020_film)",
+    "title": "Tesla",
+    "year": 2020,
+    "genres": ["Drama", "Biography"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tesla_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_40-Year-Old_Version",
+    "title": "The 40-Year-Old Version",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_40-Year-Old_Version"
+  },
+  {
+    "seedKey": "wikipedia:The_Assistant_(2019_film)",
+    "title": "The Assistant",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Assistant_(2019_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Babysitter:_Killer_Queen",
+    "title": "The Babysitter: Killer Queen",
+    "year": 2020,
+    "genres": ["Comedy", "Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Babysitter:_Killer_Queen"
+  },
+  {
+    "seedKey": "wikipedia:The_Banker_(2020_film)",
+    "title": "The Banker",
+    "year": 2020,
+    "genres": ["Drama", "Historical"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Banker_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Boys_in_the_Band_(2020_film)",
+    "title": "The Boys in the Band",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Boys_in_the_Band_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Broken_Hearts_Gallery",
+    "title": "The Broken Hearts Gallery",
+    "year": 2020,
+    "genres": ["Comedy", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Broken_Hearts_Gallery"
+  },
+  {
+    "seedKey": "wikipedia:The_Burnt_Orange_Heresy",
+    "title": "The Burnt Orange Heresy",
+    "year": 2020,
+    "genres": ["Crime", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Burnt_Orange_Heresy"
+  },
+  {
+    "seedKey": "wikipedia:The_Call_(2020_American_film)",
+    "title": "The Call",
+    "year": 2020,
+    "genres": ["Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Call_(2020_American_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Call_of_the_Wild_(2020_film)",
+    "title": "The Call of the Wild",
+    "year": 2020,
+    "genres": ["Adventure"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Call_of_the_Wild_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Christmas_Chronicles_2",
+    "title": "The Christmas Chronicles 2",
+    "year": 2020,
+    "genres": ["Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Christmas_Chronicles_2"
+  },
+  {
+    "seedKey": "wikipedia:The_Climb_(2019_film)",
+    "title": "The Climb",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Climb_(2019_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Craft:_Legacy",
+    "title": "The Craft: Legacy",
+    "year": 2020,
+    "genres": ["Horror", "Supernatural"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Craft:_Legacy"
+  },
+  {
+    "seedKey": "wikipedia:The_Croods:_A_New_Age",
+    "title": "The Croods: A New Age",
+    "year": 2020,
+    "genres": ["Adventure", "Animated", "Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
+  },
+  {
+    "seedKey": "wikipedia:The_Dark_and_the_Wicked",
+    "title": "The Dark and the Wicked",
+    "year": 2020,
+    "genres": ["Horror", "Supernatural"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Dark_and_the_Wicked"
+  },
+  {
+    "seedKey": "wikipedia:The_Devil_All_the_Time_(film)",
+    "title": "The Devil All the Time",
+    "year": 2020,
+    "genres": ["Crime", "Drama", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Devil_All_the_Time_(film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Devil_Has_a_Name",
+    "title": "The Devil Has a Name",
+    "year": 2020,
+    "genres": ["Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Devil_Has_a_Name"
+  },
+  {
+    "seedKey": "wikipedia:The_Empty_Man_(film)",
+    "title": "The Empty Man",
+    "year": 2020,
+    "genres": ["Horror", "Supernatural"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Empty_Man_(film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Gentlemen_(2019_film)",
+    "title": "The Gentlemen",
+    "year": 2020,
+    "genres": ["Action", "Comedy"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Gentlemen_(2019_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Glorias",
+    "title": "The Glorias",
+    "year": 2020,
+    "genres": ["Drama", "Biography"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Glorias"
+  },
+  {
+    "seedKey": "wikipedia:The_Grudge_(2020_film)",
+    "title": "The Grudge",
+    "year": 2020,
+    "genres": ["Horror", "Supernatural"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Grudge_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Half_of_It",
+    "title": "The Half of It",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Half_of_It"
+  },
+  {
+    "seedKey": "wikipedia:The_High_Note",
+    "title": "The High Note",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_High_Note"
+  },
+  {
+    "seedKey": "wikipedia:The_Hunt_(2020_film)",
+    "title": "The Hunt",
+    "year": 2020,
+    "genres": ["Horror", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Hunt_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Informer_(2019_film)",
+    "title": "The Informer",
+    "year": 2020,
+    "genres": ["Crime", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Informer_(2019_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Invisible_Man_(2020_film)",
+    "title": "The Invisible Man",
+    "year": 2020,
+    "genres": ["Horror", "Science Fiction"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Invisible_Man_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Kid_Detective",
+    "title": "The Kid Detective",
+    "year": 2020,
+    "genres": ["Comedy", "Drama", "Mystery"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Kid_Detective"
+  },
+  {
+    "seedKey": "wikipedia:The_Kindness_of_Strangers_(film)",
+    "title": "The Kindness of Strangers",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Kindness_of_Strangers_(film)"
+  },
+  {
+    "seedKey": "wikipedia:The_King_of_Staten_Island",
+    "title": "The King of Staten Island",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_King_of_Staten_Island"
+  },
+  {
+    "seedKey": "wikipedia:The_Kissing_Booth_2",
+    "title": "The Kissing Booth 2",
+    "year": 2020,
+    "genres": ["Comedy", "Teen", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Kissing_Booth_2"
+  },
+  {
+    "seedKey": "wikipedia:The_Last_Days_of_American_Crime",
+    "title": "The Last Days of American Crime",
+    "year": 2020,
+    "genres": ["Action", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Last_Days_of_American_Crime"
+  },
+  {
+    "seedKey": "wikipedia:The_Last_Full_Measure_(2019_film)",
+    "title": "The Last Full Measure",
+    "year": 2020,
+    "genres": ["Drama", "War"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Last_Full_Measure_(2019_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Last_Shift",
+    "title": "The Last Shift",
+    "year": 2020,
+    "genres": ["Comedy", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Last_Shift"
+  },
+  {
+    "seedKey": "wikipedia:The_Last_Thing_He_Wanted_(film)",
+    "title": "The Last Thing He Wanted",
+    "year": 2020,
+    "genres": ["Political", "Thriller"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Last_Thing_He_Wanted_(film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Last_Vermeer",
+    "title": "The Last Vermeer",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Last_Vermeer"
+  },
+  {
+    "seedKey": "wikipedia:The_Lie_(2018_film)",
+    "title": "The Lie",
+    "year": 2020,
+    "genres": ["Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Lie_(2018_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Life_Ahead",
+    "title": "The Life Ahead",
+    "year": 2020,
+    "genres": ["Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Life_Ahead"
+  },
+  {
+    "seedKey": "wikipedia:The_Lodge_(film)",
+    "title": "The Lodge",
+    "year": 2020,
+    "genres": ["Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Lodge_(film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Lost_Husband",
+    "title": "The Lost Husband",
+    "year": 2020,
+    "genres": ["Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Lost_Husband"
+  },
+  {
+    "seedKey": "wikipedia:The_Lovebirds_(2020_film)",
+    "title": "The Lovebirds",
+    "year": 2020,
+    "genres": ["Comedy", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Lovebirds_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Main_Event_(2020_film)",
+    "title": "The Main Event",
+    "year": 2020,
+    "genres": ["Comedy", "Sports"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Main_Event_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Midnight_Sky",
+    "title": "The Midnight Sky",
+    "year": 2020,
+    "genres": ["Science Fiction"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Midnight_Sky"
+  },
+  {
+    "seedKey": "wikipedia:The_Murder_of_Nicole_Brown_Simpson",
+    "title": "The Murder of Nicole Brown Simpson",
+    "year": 2020,
+    "genres": ["Crime", "Horror"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Murder_of_Nicole_Brown_Simpson"
+  },
+  {
+    "seedKey": "wikipedia:The_Nest_(2020_film)",
+    "title": "The Nest",
+    "year": 2020,
+    "genres": ["Drama", "Romance"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Nest_(2020_film)"
+  },
+  {
+    "seedKey": "wikipedia:The_New_Mutants_(film)",
+    "title": "The New Mutants",
+    "year": 2020,
+    "genres": ["Horror", "Superhero"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_New_Mutants_(film)"
+  },
+  {
+    "seedKey": "wikipedia:The_Night_Clerk",
+    "title": "The Night Clerk",
+    "year": 2020,
+    "genres": ["Crime", "Drama"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Night_Clerk"
+  },
+  {
+    "seedKey": "wikipedia:The_Old_Guard_(2020_film)",
+    "title": "The Old Guard",
+    "year": 2020,
+    "genres": ["Superhero"],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Old_Guard_(2020_film)"
+  }
+]
