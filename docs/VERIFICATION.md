@@ -59,6 +59,6 @@ Known mistakes: “underwater archaeology” finds a film about an underwater ca
 
 Docker smoke checks are included in CI: build/start, migrate/seed, readiness through the proxy, SPA deep link, registration and authenticated cookie request. The public HTTPS deployment still requires a real host and DNS/TLS verification.
 
-Secrets: a scan of the project files found no API keys, tokens or private keys. `.env` files, `node_modules`, build output and `.tmp` are ignored. The folder is not yet a Git repository, so there is no history to check.
+Secrets: a scan of the project files found no API keys, tokens or private keys. `.env` files, `node_modules`, build output and `.tmp` are ignored. The repository now has Git history on `main`; the current submission commit is checked against `origin/main` before delivery.
 
 Email verification and recovery, external proof of age and distributed rate limiting are outside scope. The optional 220-film baseline has no posters, directors, runtimes or ratings; admins must classify those films before anyone else can see them.
