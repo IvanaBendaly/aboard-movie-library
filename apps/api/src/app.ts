@@ -61,12 +61,15 @@ export function createApp(
   );
   const cookieName =
     config.NODE_ENV === 'production' ? '__Host-frame_session' : 'frame_session';
-  const cookieOptions = {
-    httpOnly: true,
-    secure: config.NODE_ENV === 'production',
-    sameSite: 'lax' as const,
-    path: '/',
-  };
+    const cookieOptions = {
+      httpOnly: true,
+      secure: config.NODE_ENV === 'production',
+      // The hosted UI and API are separate origins. Secure cross-origin
+      // requests require SameSite=None; origin validation still protects
+      // state-changing requests.
+      sameSite: (config.NODE_ENV === 'production' ? 'none' : 'lax') as const,
+      path: '/',
+    };
   const token = (req: express.Request): string | undefined => {
     const value: unknown = req.cookies?.[cookieName];
     return typeof value === 'string' ? value : undefined;
