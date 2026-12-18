@@ -10,7 +10,7 @@ COPY package*.json ./
 COPY apps/api/package.json apps/api/package.json
 COPY apps/web/package.json apps/web/package.json
 COPY packages/contracts/package.json packages/contracts/package.json
-RUN npm ci --prefer-offline --maxsockets=6 --fetch-retries=5 --fetch-timeout=600000
+RUN npm ci --include=dev --prefer-offline --maxsockets=6 --fetch-retries=5 --fetch-timeout=600000
 
 COPY . .
 RUN npm run db:generate && npm run build -w @frame/contracts && npm run build -w @frame/api
